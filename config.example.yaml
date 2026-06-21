@@ -1,0 +1,16 @@
+# Each target is a page Warden will fetch, extract text from, and compare
+# against its last encrypted snapshot. `selector` is a CSS selector — leave
+# it out to use the whole page body.
+
+targets:
+  - name: "Example: vendor status page"
+    url: "https://example.com/status"
+    selector: "main"
+
+  - name: "Example: pricing page"
+    url: "https://example.com/pricing"
+    selector: "#pricing"
+
+  - name: "Example: security advisories"
+    url: "https://example.com/security/advisories"
+    selector: "article"

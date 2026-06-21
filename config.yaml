@@ -1,0 +1,4 @@
+targets:
+  - name: "Example: a vendor's status page"
+    url: "https://example.com/status"
+    selector: "main"
